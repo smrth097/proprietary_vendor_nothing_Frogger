@@ -4,7 +4,7 @@
 
 LOCAL_PATH := $(call my-dir)
 
-ifeq ($(TARGET_DEVICE),frogger)
+ifeq ($(TARGET_DEVICE),Frogger)
 
 $(call add-radio-file-sha1-checked,radio/abl.img,837c13fd42322297efcbb27c560ae432e62cb773)
 $(call add-radio-file-sha1-checked,radio/aop.img,d673578c846c7c36721e4c131c5a61fedbf718d1)
