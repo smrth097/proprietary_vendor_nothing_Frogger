@@ -541,9 +541,7 @@ PRODUCT_COPY_FILES += \
     vendor/nothing/Frogger/proprietary/vendor/etc/telephony_packages.xml:$(TARGET_COPY_OUT_VENDOR)/etc/telephony_packages.xml \
     vendor/nothing/Frogger/proprietary/vendor/etc/thermal-engine.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine.conf \
     vendor/nothing/Frogger/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
-    vendor/nothing/Frogger/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     vendor/nothing/Frogger/proprietary/vendor/etc/wifi/qca6750/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/qca6750/WCNSS_qcom_cfg.ini \
-    vendor/nothing/Frogger/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/nothing/Frogger/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
     vendor/nothing/Frogger/proprietary/vendor/firmware/100_Haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/100_Haptic.bin \
     vendor/nothing/Frogger/proprietary/vendor/firmware/101_Haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/101_Haptic.bin \
@@ -1584,7 +1582,6 @@ PRODUCT_PACKAGES += \
     aw882xx_cali \
     cdsprpcd \
     cnd \
-    cnss-daemon \
     diag-router \
     dlsc \
     dpmQmiMgr \
