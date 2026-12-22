@@ -1162,6 +1162,7 @@ PRODUCT_PACKAGES += \
     libqsh_ble_pb \
     libqshcamera \
     libqsocket \
+    libqspm-mem-utils-vendor \
     libqtigefar \
     libqtiidentitycredential \
     libqtikeymint \
@@ -1370,6 +1371,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qesdhal@1.1 \
     vendor.qti.qesdhal@1.2 \
     vendor.qti.qesdhal@1.3 \
+    vendor.qti.qspmhal-V1-ndk \
     vendor.qti.voiceprint@1.0 \
     vendor_lib_rfsa_adsp_libQnnHtpV73_so \
     vendor_lib_rfsa_adsp_libQnnHtpV73Skel_so \
