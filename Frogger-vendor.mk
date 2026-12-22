@@ -1557,11 +1557,17 @@ PRODUCT_PACKAGES += \
     ims-dataservice-daemon \
     ims_rtp_daemon \
     imsdaemon \
+    init.crda \
     init.kernel.early_boot-memory \
     init.kernel.post_boot-memory \
     init.kernel.post_boot-volcano \
     init.kernel.post_boot-volcano_default_4_3_1 \
     init.kernel.post_boot \
+    init.mdm \
+    init.qcom.class_core \
+    init.qcom.coex \
+    init.qcom.efs.sync \
+    init.qcom.sdio \
     init.qcom.sensors \
     init.qti.graphics \
     init.qti.kernel \
